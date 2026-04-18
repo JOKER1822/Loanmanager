@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+<h2>Admin Dashboard</h2>
+<button onclick="addLoan()">Add Loan</button>
+<button onclick="viewLoans()">View Loans</button>
+<button onclick="logout()">Logout</button>
+</div>
+
+<script>
+function logout(){
+ localStorage.clear();
+ location='index.html';
+}
+function addLoan(){
+ alert('Add Loan Feature');
+}
+function viewLoans(){
+ alert('View Loans Feature');
+}
+</script>
+</body>
+</html>
